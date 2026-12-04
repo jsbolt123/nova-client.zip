@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "nova",
+  "version": "1.0.0",
+  "name": "Nova Client",
+  "description": "Utility client with a click menu, keybinds and module list.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nova.Nova"] },
+  "mixins": ["nova.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
